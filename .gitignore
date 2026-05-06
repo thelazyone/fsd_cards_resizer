@@ -1,0 +1,15 @@
+# Rust
+/target
+
+# Local test images / fixtures
+/test/
+
+# Export / build output from the app
+/output/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+~*
